@@ -1,0 +1,16 @@
+event_id,event_name,event_date,venue_id,artist_id,category,original_ticket_price,total_capacity,status
+EVT001,Coldplay - Music of the Spheres,2024-06-15,VEN001,ART001,concert,85.00,50000,completed
+EVT002,Ajax vs PSV,2024-06-22,VEN002,ART002,sport,45.00,54000,completed
+EVT003,Rammstein - European Tour,2024-07-04,VEN003,ART003,concert,95.00,35000,completed
+EVT004,Comedy Night Amsterdam,2024-07-10,VEN004,ART004,comedy,30.00,800,completed
+EVT005,Tomorrowland,2024-07-19,VEN005,ART005,festival,250.00,400000,completed
+EVT006,Beyonce - Renaissance Tour,2024-08-03,VEN001,ART006,concert,120.00,50000,completed
+EVT007,Feyenoord vs AZ,2024-08-11,VEN006,ART007,sport,40.00,51000,completed
+EVT008,Ed Sheeran - Mathematics Tour,2024-08-24,VEN003,ART008,concert,75.00,60000,completed
+EVT009,Stand Up Comedy Special,2024-09-05,VEN004,ART009,comedy,25.00,600,completed
+EVT010,Defqon.1 Festival,2024-09-14,VEN007,ART010,festival,195.00,60000,completed
+EVT011,Metallica - M72 World Tour,2024-09-28,VEN001,ART011,concert,110.00,50000,completed
+EVT012,PSV vs Feyenoord,2024-10-06,VEN002,ART012,sport,50.00,35000,completed
+EVT013,Harry Styles - Love on Tour,2024-10-19,VEN003,ART013,concert,90.00,40000,upcoming
+EVT014,New Year Comedy Gala,2024-12-28,VEN004,ART014,comedy,55.00,1000,upcoming
+EVT015,Armin van Buuren - ASOT,2024-11-09,VEN007,ART015,festival,80.00,15000,completed

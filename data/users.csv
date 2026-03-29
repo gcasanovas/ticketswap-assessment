@@ -1,0 +1,16 @@
+user_id,username,email,country,created_at,is_verified,account_status
+USR001,jan_k,jan.k@email.nl,NL,2022-01-15 10:00:00,true,active
+USR002,sophie_m,sophie.m@email.nl,NL,2022-02-20 11:00:00,true,active
+USR003,luca_b,luca.b@email.it,IT,2022-03-10 09:00:00,true,active
+USR004,emma_v,emma.v@email.nl,NL,2022-04-05 14:00:00,true,active
+USR005,tom_w,tom.w@email.de,DE,2022-05-12 10:00:00,false,active
+USR006,anna_p,anna.p@email.nl,NL,2022-06-18 11:00:00,true,active
+USR007,mike_d,mike.d@email.be,BE,2022-07-22 09:00:00,true,active
+USR008,sara_l,sara.l@email.nl,NL,2022-08-30 14:00:00,true,active
+USR009,peter_h,peter.h@email.nl,NL,2022-09-14 10:00:00,false,suspended
+USR010,lisa_n,lisa.n@email.nl,NL,2022-10-25 11:00:00,true,active
+USR011,david_s,david.s@email.de,DE,2023-01-08 09:00:00,true,active
+USR012,julia_r,julia.r@email.nl,NL,2023-02-14 14:00:00,true,active
+USR013,mark_t,mark.t@email.nl,NL,2023-03-20 10:00:00,true,active
+USR014,nina_c,nina.c@email.fr,FR,2023-04-10 11:00:00,false,active
+USR015,kevin_o,kevin.o@email.nl,NL,2023-05-15 09:00:00,true,active
